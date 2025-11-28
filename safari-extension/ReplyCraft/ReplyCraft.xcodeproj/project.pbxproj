@@ -1,0 +1,1001 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		FAC598142ED9366F00DD0086 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC598132ED9366F00DD0086 /* AppDelegate.swift */; };
+		FAC598162ED9366F00DD0086 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC598152ED9366F00DD0086 /* SceneDelegate.swift */; };
+		FAC598192ED9366F00DD0086 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FAC598172ED9366F00DD0086 /* LaunchScreen.storyboard */; };
+		FAC5981C2ED9366F00DD0086 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FAC5981A2ED9366F00DD0086 /* Main.storyboard */; };
+		FAC598252ED9366F00DD0086 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC598242ED9366F00DD0086 /* AppDelegate.swift */; };
+		FAC598282ED9366F00DD0086 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FAC598262ED9366F00DD0086 /* Main.storyboard */; };
+		FAC5982F2ED9366F00DD0086 /* ReplyCraft Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = FAC5982E2ED9366F00DD0086 /* ReplyCraft Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		FAC598392ED9366F00DD0086 /* ReplyCraft Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = FAC598382ED9366F00DD0086 /* ReplyCraft Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		FAC5983E2ED9366F00DD0086 /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = FAC598032ED9366E00DD0086 /* Main.html */; };
+		FAC5983F2ED9366F00DD0086 /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = FAC598032ED9366E00DD0086 /* Main.html */; };
+		FAC598402ED9366F00DD0086 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = FAC598052ED9366E00DD0086 /* Icon.png */; };
+		FAC598412ED9366F00DD0086 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = FAC598052ED9366E00DD0086 /* Icon.png */; };
+		FAC598422ED9366F00DD0086 /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = FAC598062ED9366E00DD0086 /* Style.css */; };
+		FAC598432ED9366F00DD0086 /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = FAC598062ED9366E00DD0086 /* Style.css */; };
+		FAC598442ED9366F00DD0086 /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = FAC598072ED9366E00DD0086 /* Script.js */; };
+		FAC598452ED9366F00DD0086 /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = FAC598072ED9366E00DD0086 /* Script.js */; };
+		FAC598462ED9366F00DD0086 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC598082ED9366E00DD0086 /* ViewController.swift */; };
+		FAC598472ED9366F00DD0086 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC598082ED9366E00DD0086 /* ViewController.swift */; };
+		FAC598482ED9366F00DD0086 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FAC598092ED9366F00DD0086 /* Assets.xcassets */; };
+		FAC598492ED9366F00DD0086 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FAC598092ED9366F00DD0086 /* Assets.xcassets */; };
+		FAC5984A2ED9366F00DD0086 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC5980B2ED9366F00DD0086 /* SafariWebExtensionHandler.swift */; };
+		FAC5984B2ED9366F00DD0086 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC5980B2ED9366F00DD0086 /* SafariWebExtensionHandler.swift */; };
+		FAC598632ED9367000DD0086 /* background in Resources */ = {isa = PBXBuildFile; fileRef = FAC5985D2ED9367000DD0086 /* background */; };
+		FAC598642ED9367000DD0086 /* popup in Resources */ = {isa = PBXBuildFile; fileRef = FAC5985E2ED9367000DD0086 /* popup */; };
+		FAC598652ED9367000DD0086 /* content in Resources */ = {isa = PBXBuildFile; fileRef = FAC5985F2ED9367000DD0086 /* content */; };
+		FAC598662ED9367000DD0086 /* chunks in Resources */ = {isa = PBXBuildFile; fileRef = FAC598602ED9367000DD0086 /* chunks */; };
+		FAC598672ED9367000DD0086 /* icons in Resources */ = {isa = PBXBuildFile; fileRef = FAC598612ED9367000DD0086 /* icons */; };
+		FAC598682ED9367000DD0086 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = FAC598622ED9367000DD0086 /* manifest.json */; };
+		FAC598692ED9367000DD0086 /* background in Resources */ = {isa = PBXBuildFile; fileRef = FAC5985D2ED9367000DD0086 /* background */; };
+		FAC5986A2ED9367000DD0086 /* popup in Resources */ = {isa = PBXBuildFile; fileRef = FAC5985E2ED9367000DD0086 /* popup */; };
+		FAC5986B2ED9367000DD0086 /* content in Resources */ = {isa = PBXBuildFile; fileRef = FAC5985F2ED9367000DD0086 /* content */; };
+		FAC5986C2ED9367000DD0086 /* chunks in Resources */ = {isa = PBXBuildFile; fileRef = FAC598602ED9367000DD0086 /* chunks */; };
+		FAC5986D2ED9367000DD0086 /* icons in Resources */ = {isa = PBXBuildFile; fileRef = FAC598612ED9367000DD0086 /* icons */; };
+		FAC5986E2ED9367000DD0086 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = FAC598622ED9367000DD0086 /* manifest.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		FAC598302ED9366F00DD0086 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FAC597FD2ED9366E00DD0086 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FAC5982D2ED9366F00DD0086;
+			remoteInfo = "ReplyCraft Extension (iOS)";
+		};
+		FAC5983A2ED9366F00DD0086 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FAC597FD2ED9366E00DD0086 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FAC598372ED9366F00DD0086;
+			remoteInfo = "ReplyCraft Extension (macOS)";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		FAC598512ED9366F00DD0086 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				FAC5982F2ED9366F00DD0086 /* ReplyCraft Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAC598582ED9366F00DD0086 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				FAC598392ED9366F00DD0086 /* ReplyCraft Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		FAC598042ED9366E00DD0086 /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		FAC598052ED9366E00DD0086 /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		FAC598062ED9366E00DD0086 /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		FAC598072ED9366E00DD0086 /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		FAC598082ED9366E00DD0086 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		FAC598092ED9366F00DD0086 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FAC5980B2ED9366F00DD0086 /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		FAC598102ED9366F00DD0086 /* ReplyCraft.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ReplyCraft.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAC598132ED9366F00DD0086 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		FAC598152ED9366F00DD0086 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		FAC598182ED9366F00DD0086 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		FAC5981B2ED9366F00DD0086 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		FAC5981D2ED9366F00DD0086 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FAC598222ED9366F00DD0086 /* ReplyCraft.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ReplyCraft.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAC598242ED9366F00DD0086 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		FAC598272ED9366F00DD0086 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		FAC598292ED9366F00DD0086 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FAC5982E2ED9366F00DD0086 /* ReplyCraft Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "ReplyCraft Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAC598332ED9366F00DD0086 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FAC598382ED9366F00DD0086 /* ReplyCraft Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "ReplyCraft Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAC5983D2ED9366F00DD0086 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FAC5985D2ED9367000DD0086 /* background */ = {isa = PBXFileReference; lastKnownFileType = folder; name = background; path = Resources/background; sourceTree = "<group>"; };
+		FAC5985E2ED9367000DD0086 /* popup */ = {isa = PBXFileReference; lastKnownFileType = folder; name = popup; path = Resources/popup; sourceTree = "<group>"; };
+		FAC5985F2ED9367000DD0086 /* content */ = {isa = PBXFileReference; lastKnownFileType = folder; name = content; path = Resources/content; sourceTree = "<group>"; };
+		FAC598602ED9367000DD0086 /* chunks */ = {isa = PBXFileReference; lastKnownFileType = folder; name = chunks; path = Resources/chunks; sourceTree = "<group>"; };
+		FAC598612ED9367000DD0086 /* icons */ = {isa = PBXFileReference; lastKnownFileType = folder; name = icons; path = Resources/icons; sourceTree = "<group>"; };
+		FAC598622ED9367000DD0086 /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = Resources/manifest.json; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FAC5980D2ED9366F00DD0086 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAC5981F2ED9366F00DD0086 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAC5982B2ED9366F00DD0086 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAC598352ED9366F00DD0086 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FAC597FC2ED9366E00DD0086 = {
+			isa = PBXGroup;
+			children = (
+				FAC598012ED9366E00DD0086 /* Shared (App) */,
+				FAC5980A2ED9366F00DD0086 /* Shared (Extension) */,
+				FAC598122ED9366F00DD0086 /* iOS (App) */,
+				FAC598232ED9366F00DD0086 /* macOS (App) */,
+				FAC598322ED9366F00DD0086 /* iOS (Extension) */,
+				FAC5983C2ED9366F00DD0086 /* macOS (Extension) */,
+				FAC598112ED9366F00DD0086 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FAC598012ED9366E00DD0086 /* Shared (App) */ = {
+			isa = PBXGroup;
+			children = (
+				FAC598082ED9366E00DD0086 /* ViewController.swift */,
+				FAC598092ED9366F00DD0086 /* Assets.xcassets */,
+				FAC598022ED9366E00DD0086 /* Resources */,
+			);
+			path = "Shared (App)";
+			sourceTree = "<group>";
+		};
+		FAC598022ED9366E00DD0086 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FAC598032ED9366E00DD0086 /* Main.html */,
+				FAC598052ED9366E00DD0086 /* Icon.png */,
+				FAC598062ED9366E00DD0086 /* Style.css */,
+				FAC598072ED9366E00DD0086 /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		FAC5980A2ED9366F00DD0086 /* Shared (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				FAC5985C2ED9367000DD0086 /* Resources */,
+				FAC5980B2ED9366F00DD0086 /* SafariWebExtensionHandler.swift */,
+			);
+			path = "Shared (Extension)";
+			sourceTree = "<group>";
+		};
+		FAC598112ED9366F00DD0086 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FAC598102ED9366F00DD0086 /* ReplyCraft.app */,
+				FAC598222ED9366F00DD0086 /* ReplyCraft.app */,
+				FAC5982E2ED9366F00DD0086 /* ReplyCraft Extension.appex */,
+				FAC598382ED9366F00DD0086 /* ReplyCraft Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FAC598122ED9366F00DD0086 /* iOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				FAC598132ED9366F00DD0086 /* AppDelegate.swift */,
+				FAC598152ED9366F00DD0086 /* SceneDelegate.swift */,
+				FAC598172ED9366F00DD0086 /* LaunchScreen.storyboard */,
+				FAC5981A2ED9366F00DD0086 /* Main.storyboard */,
+				FAC5981D2ED9366F00DD0086 /* Info.plist */,
+			);
+			path = "iOS (App)";
+			sourceTree = "<group>";
+		};
+		FAC598232ED9366F00DD0086 /* macOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				FAC598242ED9366F00DD0086 /* AppDelegate.swift */,
+				FAC598262ED9366F00DD0086 /* Main.storyboard */,
+				FAC598292ED9366F00DD0086 /* Info.plist */,
+			);
+			path = "macOS (App)";
+			sourceTree = "<group>";
+		};
+		FAC598322ED9366F00DD0086 /* iOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				FAC598332ED9366F00DD0086 /* Info.plist */,
+			);
+			path = "iOS (Extension)";
+			sourceTree = "<group>";
+		};
+		FAC5983C2ED9366F00DD0086 /* macOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				FAC5983D2ED9366F00DD0086 /* Info.plist */,
+			);
+			path = "macOS (Extension)";
+			sourceTree = "<group>";
+		};
+		FAC5985C2ED9367000DD0086 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FAC5985D2ED9367000DD0086 /* background */,
+				FAC5985E2ED9367000DD0086 /* popup */,
+				FAC5985F2ED9367000DD0086 /* content */,
+				FAC598602ED9367000DD0086 /* chunks */,
+				FAC598612ED9367000DD0086 /* icons */,
+				FAC598622ED9367000DD0086 /* manifest.json */,
+			);
+			name = Resources;
+			path = "Shared (Extension)";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FAC5980F2ED9366F00DD0086 /* ReplyCraft (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FAC598522ED9366F00DD0086 /* Build configuration list for PBXNativeTarget "ReplyCraft (iOS)" */;
+			buildPhases = (
+				FAC5980C2ED9366F00DD0086 /* Sources */,
+				FAC5980D2ED9366F00DD0086 /* Frameworks */,
+				FAC5980E2ED9366F00DD0086 /* Resources */,
+				FAC598512ED9366F00DD0086 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FAC598312ED9366F00DD0086 /* PBXTargetDependency */,
+			);
+			name = "ReplyCraft (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "ReplyCraft (iOS)";
+			productReference = FAC598102ED9366F00DD0086 /* ReplyCraft.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FAC598212ED9366F00DD0086 /* ReplyCraft (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FAC598592ED9366F00DD0086 /* Build configuration list for PBXNativeTarget "ReplyCraft (macOS)" */;
+			buildPhases = (
+				FAC5981E2ED9366F00DD0086 /* Sources */,
+				FAC5981F2ED9366F00DD0086 /* Frameworks */,
+				FAC598202ED9366F00DD0086 /* Resources */,
+				FAC598582ED9366F00DD0086 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FAC5983B2ED9366F00DD0086 /* PBXTargetDependency */,
+			);
+			name = "ReplyCraft (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "ReplyCraft (macOS)";
+			productReference = FAC598222ED9366F00DD0086 /* ReplyCraft.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FAC5982D2ED9366F00DD0086 /* ReplyCraft Extension (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FAC5984E2ED9366F00DD0086 /* Build configuration list for PBXNativeTarget "ReplyCraft Extension (iOS)" */;
+			buildPhases = (
+				FAC5982A2ED9366F00DD0086 /* Sources */,
+				FAC5982B2ED9366F00DD0086 /* Frameworks */,
+				FAC5982C2ED9366F00DD0086 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "ReplyCraft Extension (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "ReplyCraft Extension (iOS)";
+			productReference = FAC5982E2ED9366F00DD0086 /* ReplyCraft Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		FAC598372ED9366F00DD0086 /* ReplyCraft Extension (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FAC598552ED9366F00DD0086 /* Build configuration list for PBXNativeTarget "ReplyCraft Extension (macOS)" */;
+			buildPhases = (
+				FAC598342ED9366F00DD0086 /* Sources */,
+				FAC598352ED9366F00DD0086 /* Frameworks */,
+				FAC598362ED9366F00DD0086 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "ReplyCraft Extension (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "ReplyCraft Extension (macOS)";
+			productReference = FAC598382ED9366F00DD0086 /* ReplyCraft Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FAC597FD2ED9366E00DD0086 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2610;
+				LastUpgradeCheck = 2610;
+				TargetAttributes = {
+					FAC5980F2ED9366F00DD0086 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					FAC598212ED9366F00DD0086 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					FAC5982D2ED9366F00DD0086 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					FAC598372ED9366F00DD0086 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+				};
+			};
+			buildConfigurationList = FAC598002ED9366E00DD0086 /* Build configuration list for PBXProject "ReplyCraft" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FAC597FC2ED9366E00DD0086;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FAC598112ED9366F00DD0086 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FAC5980F2ED9366F00DD0086 /* ReplyCraft (iOS) */,
+				FAC598212ED9366F00DD0086 /* ReplyCraft (macOS) */,
+				FAC5982D2ED9366F00DD0086 /* ReplyCraft Extension (iOS) */,
+				FAC598372ED9366F00DD0086 /* ReplyCraft Extension (macOS) */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FAC5980E2ED9366F00DD0086 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAC598402ED9366F00DD0086 /* Icon.png in Resources */,
+				FAC598192ED9366F00DD0086 /* LaunchScreen.storyboard in Resources */,
+				FAC5983E2ED9366F00DD0086 /* Main.html in Resources */,
+				FAC598442ED9366F00DD0086 /* Script.js in Resources */,
+				FAC598482ED9366F00DD0086 /* Assets.xcassets in Resources */,
+				FAC5981C2ED9366F00DD0086 /* Main.storyboard in Resources */,
+				FAC598422ED9366F00DD0086 /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAC598202ED9366F00DD0086 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAC598412ED9366F00DD0086 /* Icon.png in Resources */,
+				FAC598432ED9366F00DD0086 /* Style.css in Resources */,
+				FAC598282ED9366F00DD0086 /* Main.storyboard in Resources */,
+				FAC598452ED9366F00DD0086 /* Script.js in Resources */,
+				FAC598492ED9366F00DD0086 /* Assets.xcassets in Resources */,
+				FAC5983F2ED9366F00DD0086 /* Main.html in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAC5982C2ED9366F00DD0086 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAC5986B2ED9367000DD0086 /* content in Resources */,
+				FAC598692ED9367000DD0086 /* background in Resources */,
+				FAC5986C2ED9367000DD0086 /* chunks in Resources */,
+				FAC5986D2ED9367000DD0086 /* icons in Resources */,
+				FAC5986E2ED9367000DD0086 /* manifest.json in Resources */,
+				FAC5986A2ED9367000DD0086 /* popup in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAC598362ED9366F00DD0086 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAC598652ED9367000DD0086 /* content in Resources */,
+				FAC598632ED9367000DD0086 /* background in Resources */,
+				FAC598662ED9367000DD0086 /* chunks in Resources */,
+				FAC598672ED9367000DD0086 /* icons in Resources */,
+				FAC598682ED9367000DD0086 /* manifest.json in Resources */,
+				FAC598642ED9367000DD0086 /* popup in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FAC5980C2ED9366F00DD0086 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAC598462ED9366F00DD0086 /* ViewController.swift in Sources */,
+				FAC598142ED9366F00DD0086 /* AppDelegate.swift in Sources */,
+				FAC598162ED9366F00DD0086 /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAC5981E2ED9366F00DD0086 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAC598472ED9366F00DD0086 /* ViewController.swift in Sources */,
+				FAC598252ED9366F00DD0086 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAC5982A2ED9366F00DD0086 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAC5984A2ED9366F00DD0086 /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAC598342ED9366F00DD0086 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAC5984B2ED9366F00DD0086 /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FAC598312ED9366F00DD0086 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FAC5982D2ED9366F00DD0086 /* ReplyCraft Extension (iOS) */;
+			targetProxy = FAC598302ED9366F00DD0086 /* PBXContainerItemProxy */;
+		};
+		FAC5983B2ED9366F00DD0086 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FAC598372ED9366F00DD0086 /* ReplyCraft Extension (macOS) */;
+			targetProxy = FAC5983A2ED9366F00DD0086 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		FAC598032ED9366E00DD0086 /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FAC598042ED9366E00DD0086 /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		FAC598172ED9366F00DD0086 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FAC598182ED9366F00DD0086 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		FAC5981A2ED9366F00DD0086 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FAC5981B2ED9366F00DD0086 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		FAC598262ED9366F00DD0086 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FAC598272ED9366F00DD0086 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		FAC5984C2ED9366F00DD0086 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FAC5984D2ED9366F00DD0086 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		FAC5984F2ED9366F00DD0086 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C8EQ7EL7JY;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "ReplyCraft Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.replycraft.extension.Extension;
+				PRODUCT_NAME = "ReplyCraft Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FAC598502ED9366F00DD0086 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C8EQ7EL7JY;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "ReplyCraft Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.replycraft.extension.Extension;
+				PRODUCT_NAME = "ReplyCraft Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FAC598532ED9366F00DD0086 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C8EQ7EL7JY;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = ReplyCraft;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.replycraft.extension;
+				PRODUCT_NAME = ReplyCraft;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FAC598542ED9366F00DD0086 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C8EQ7EL7JY;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = ReplyCraft;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.replycraft.extension;
+				PRODUCT_NAME = ReplyCraft;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FAC598562ED9366F00DD0086 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C8EQ7EL7JY;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "ReplyCraft Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.replycraft.extension.Extension;
+				PRODUCT_NAME = "ReplyCraft Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FAC598572ED9366F00DD0086 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C8EQ7EL7JY;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "ReplyCraft Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.replycraft.extension.Extension;
+				PRODUCT_NAME = "ReplyCraft Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		FAC5985A2ED9366F00DD0086 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C8EQ7EL7JY;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = ReplyCraft;
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.replycraft.extension;
+				PRODUCT_NAME = ReplyCraft;
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FAC5985B2ED9366F00DD0086 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C8EQ7EL7JY;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = ReplyCraft;
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.replycraft.extension;
+				PRODUCT_NAME = ReplyCraft;
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FAC598002ED9366E00DD0086 /* Build configuration list for PBXProject "ReplyCraft" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAC5984C2ED9366F00DD0086 /* Debug */,
+				FAC5984D2ED9366F00DD0086 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FAC5984E2ED9366F00DD0086 /* Build configuration list for PBXNativeTarget "ReplyCraft Extension (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAC5984F2ED9366F00DD0086 /* Debug */,
+				FAC598502ED9366F00DD0086 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FAC598522ED9366F00DD0086 /* Build configuration list for PBXNativeTarget "ReplyCraft (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAC598532ED9366F00DD0086 /* Debug */,
+				FAC598542ED9366F00DD0086 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FAC598552ED9366F00DD0086 /* Build configuration list for PBXNativeTarget "ReplyCraft Extension (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAC598562ED9366F00DD0086 /* Debug */,
+				FAC598572ED9366F00DD0086 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FAC598592ED9366F00DD0086 /* Build configuration list for PBXNativeTarget "ReplyCraft (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAC5985A2ED9366F00DD0086 /* Debug */,
+				FAC5985B2ED9366F00DD0086 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FAC597FD2ED9366E00DD0086 /* Project object */;
+}
